@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Acompanhamento de Hábitos</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="hero-card">
+        <div>
+          <p class="eyebrow">Sistema de acompanhamento</p>
+          <h1>Acompanhe seus hábitos com consistência</h1>
+          <p>Marque cada hábito no fim do dia e veja sua sequência atual e um calendário colorido do mês.</p>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-card">
+            <strong id="currentStreak">0</strong>
+            <span>dias seguidos</span>
+          </div>
+          <div class="stat-card">
+            <strong id="bestStreak">0</strong>
+            <span>melhor sequência</span>
+          </div>
+          <div class="stat-card">
+            <strong id="completionRate">0%</strong>
+            <span>do mês</span>
+          </div>
+        </div>
+      </header>
+
+      <section class="panel">
+        <div class="panel-header">
+          <div>
+            <p class="eyebrow">Hoje</p>
+            <h2 id="todayLabel">Carregando...</h2>
+          </div>
+          <button id="resetDayBtn" class="ghost-btn" type="button">Limpar hoje</button>
+        </div>
+        <div id="habitList" class="habit-list"></div>
+        <form id="habitForm" class="habit-form">
+          <input id="newHabitInput" type="text" maxlength="30" placeholder="Adicionar novo hábito" />
+          <button type="submit">Adicionar</button>
+        </form>
+      </section>
+
+      <section class="panel">
+        <div class="panel-header">
+          <div class="month-nav">
+            <button id="prevMonthBtn" class="ghost-btn" type="button">←</button>
+            <h2 id="monthLabel">Mês</h2>
+            <button id="nextMonthBtn" class="ghost-btn" type="button">→</button>
+          </div>
+        </div>
+        <div class="calendar-weekdays">
+          <span>Seg</span>
+          <span>Ter</span>
+          <span>Qua</span>
+          <span>Qui</span>
+          <span>Sex</span>
+          <span>Sab</span>
+          <span>Dom</span>
+        </div>
+        <div id="calendarGrid" class="calendar-grid"></div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
